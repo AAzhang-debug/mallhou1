@@ -40,7 +40,7 @@ secure:
 
 # 自定义redis key
 redis:
-  database: mall
+  database: 2
   key:
     authCode: 'ums:authCode'
     orderId: 'oms:orderId'
